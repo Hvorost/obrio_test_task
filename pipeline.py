@@ -105,7 +105,7 @@ def run_full_analyzes(app_name, app_id, country='ua', review_count=100):
     Main function for running the full analysis pipeline.
     """
     # 1. Data collection
-    logging.info(f"Збір {review_count} відгуків для {app_name} (ID: {app_id}) в країні {country}...")
+    logging.info(f"Collection of {review_count} reviews for {app_name} (ID: {app_id}) in the country {country}...")
 
     try:
         # Initialize the scraper with the application ID and country
